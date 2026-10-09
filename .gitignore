@@ -1,5 +1,8 @@
 .env
 .venv/
+.tools/
+.uv-cache/
+.uv-python/
 __pycache__/
 *.pyc
 *.pyo

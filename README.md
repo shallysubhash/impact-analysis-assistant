@@ -1,14 +1,16 @@
-# Your Project Name
+# NGO Evidence and Impact Reporting Assistant
 
-A starter template for the AI Engineering Buildcamp capstone. Replace this README with a description of your own project.
+An AI Engineering Buildcamp project that helps a Bengaluru NGO turn scattered programme information into evidence-backed, reviewable impact reports.
 
 ## The Problem
 
-Describe the problem your project solves and who has it. One or two sentences.
+Programme information is scattered across WhatsApp, Gmail, Slack, PDFs, and mostly English audio recordings. NGO staff need a way to find relevant evidence, connect it to their existing impact framework, and identify supported results, conflicting information, and evidence gaps.
 
 ## What It Does
 
-Describe what the AI system does and a typical interaction. What does the user provide? What does the system return?
+Programme staff upload authorised exports and files. The system transcribes audio, retrieves relevant evidence, and maps it to the NGO's existing impact framework.
+
+It produces a reviewable report with supported indicator results, source citations, conflicting information, and evidence gaps. NGO staff review and approve findings before they are used.
 
 ## Setup
 

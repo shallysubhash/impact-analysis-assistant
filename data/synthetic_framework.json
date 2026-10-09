@@ -1,0 +1,19 @@
+{
+  "synthetic": true,
+  "programme": "Bengaluru Learning Circles",
+  "reporting_period": "2026-09",
+  "indicators": [
+    {
+      "id": "REACH",
+      "definition": "Unique enrolled learners with deduplicated registration records for September 2026."
+    },
+    {
+      "id": "ATTENDANCE",
+      "definition": "Percentage of enrolled learners attending at least 8 of the 10 September sessions. State numerator and denominator; flag an unresolved enrolment denominator."
+    },
+    {
+      "id": "LEARNING",
+      "definition": "Percentage of enrolled learners improving by at least 10 percentage points between matched baseline and endline literacy assessments. Report assessment coverage separately; do not extrapolate missing assessments."
+    }
+  ]
+}

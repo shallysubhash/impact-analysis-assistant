@@ -1,0 +1,74 @@
+[
+  {
+    "source_id": "E01",
+    "source_type": "pdf",
+    "title": "September registration register",
+    "indicator": "REACH",
+    "source_locator": "registration-register.pdf, page 2",
+    "content": "The September Bengaluru Learning Circles registration register lists 48 unique enrolled learners after deduplication. Export dated 30 September 2026; staff approval is pending.",
+    "programme": "Bengaluru Learning Circles",
+    "reporting_period": "2026-09",
+    "synthetic": true,
+    "approval_status": "pending"
+  },
+  {
+    "source_id": "E02",
+    "source_type": "whatsapp",
+    "title": "September reach message",
+    "indicator": "REACH",
+    "source_locator": "whatsapp-export.txt, message WA-014",
+    "content": "On 30 September the programme coordinator wrote: Bengaluru Learning Circles reached 52 enrolled learners in September. No registration list was attached. This conflicts with the register count of 48; neither count has final approval.",
+    "programme": "Bengaluru Learning Circles",
+    "reporting_period": "2026-09",
+    "synthetic": true,
+    "approval_status": "pending"
+  },
+  {
+    "source_id": "E03",
+    "source_type": "slack",
+    "title": "Reach reconciliation action",
+    "indicator": "REACH",
+    "source_locator": "slack-export.json, message SL-022",
+    "content": "The September Bengaluru Learning Circles reach counts are 48 in the registration register and 52 in WhatsApp. The team must reconcile four possibly duplicated or late registrations. Reconciliation has not been completed; do not treat 52 as verified.",
+    "programme": "Bengaluru Learning Circles",
+    "reporting_period": "2026-09",
+    "synthetic": true,
+    "approval_status": "pending"
+  },
+  {
+    "source_id": "E04",
+    "source_type": "pdf",
+    "title": "September attendance register",
+    "indicator": "ATTENDANCE",
+    "source_locator": "attendance-register.pdf, page 3",
+    "content": "Bengaluru Learning Circles held 10 sessions in September. Using the register cohort of 48 enrolled learners, 36 attended at least 8 sessions. Attendance is 36/48 = 75% for that cohort. Approval and reconciliation with the WhatsApp reach count of 52 are pending.",
+    "programme": "Bengaluru Learning Circles",
+    "reporting_period": "2026-09",
+    "synthetic": true,
+    "approval_status": "pending"
+  },
+  {
+    "source_id": "E05",
+    "source_type": "gmail",
+    "title": "September matched literacy assessment summary",
+    "indicator": "LEARNING",
+    "source_locator": "gmail-export.mbox, message GM-008",
+    "content": "September Bengaluru Learning Circles literacy assessments contain matched baseline and endline results for 30 of the 48 register learners. Of these 30, 20 improved by at least 10 percentage points: 20/30 = 66.7% among assessed learners. There are no matched results for the other 18 learners. Full-cohort improvement is not established.",
+    "programme": "Bengaluru Learning Circles",
+    "reporting_period": "2026-09",
+    "synthetic": true,
+    "approval_status": "pending"
+  },
+  {
+    "source_id": "E06",
+    "source_type": "audio_transcript",
+    "title": "September staff debrief transcript",
+    "indicator": "LEARNING",
+    "source_locator": "staff-debrief-transcript.txt, 00:42-01:10",
+    "content": "Synthetic English transcript of a September Bengaluru Learning Circles staff debrief: Eighteen learners still need matched baseline and endline literacy assessments. We cannot claim literacy gains for all enrolled learners. The assessment summary and attendance register require programme lead approval.",
+    "programme": "Bengaluru Learning Circles",
+    "reporting_period": "2026-09",
+    "synthetic": true,
+    "approval_status": "pending"
+  }
+]
