@@ -1,0 +1,703 @@
+{
+  "schema_version": 1,
+  "scope": "Karnataka",
+  "selection": "Karnataka cell equals Yes",
+  "source_filename": "Impact Framework_Shally - Sheet1.pdf",
+  "source_sha256": "4251f4bc95a983cdd2423f97d7f890ef623c255bec431e292923cf8901d2c0c0",
+  "source_page_count": 6,
+  "page_entry_counts": [
+    3,
+    6,
+    13,
+    12,
+    1,
+    0
+  ],
+  "entry_count": 35,
+  "text_policy": "Preserve extracted cell text and source spelling; resolve only geometrically merged cells.",
+  "entries": [
+    {
+      "strategy": "1. Action research\nand knowledge\nbuilding",
+      "activity_type": "Analysis and\ndocumentation",
+      "activities": "Documentation; Best Practices Documentation; Policy\nanalysis, policy development; creation of repository\nor database of policies/ issues; secondary data\nanalysis; visual representation of data gathered;\nImapct assessment reports",
+      "output": "Mycelium partners, networks better\nthe policy and program landscape,\nhave greater access to data and\ninformation on climate action",
+      "output_indicator": "1. Mycelium/ network partners reported to have received reports/\nhandbook/ repositories/ documentation done\n2. Mycelium/ network partners report to have better understanding of\nissues based on the reports/ documents\n3. Mycelium/ network partners chart out action points based on the\nresearch",
+      "method": "Short online surveys",
+      "karnataka": "Yes",
+      "id": "KA-P01-R04",
+      "source_page": 1,
+      "source_table_row": 4,
+      "source_bbox": [
+        300.7711929753175,
+        181.18941085872444,
+        393.5793864753175,
+        219.57825453372448
+      ],
+      "merged_cell_source_rows": {
+        "activities": 3
+      }
+    },
+    {
+      "strategy": "1. Action research\nand knowledge\nbuilding",
+      "activity_type": "Development of content/\nmodules/ guidelines",
+      "activities": "Development of materials and guides (including\ntools/ assessment frameworks) for BCC/\ncommunication campaigns",
+      "output": "Communication materials developed\nand disseminated",
+      "output_indicator": "1. No. and types of communication materials/ modules/ tools/\nassessment frameworks created and published\n2. Communication materials circulated to stakeholders for whom it is\nintended (disaggregated by gender, marginalized groups)",
+      "method": "MIS based documentation (system to be\nsetup); communication materials developed",
+      "karnataka": "Yes",
+      "id": "KA-P01-R07",
+      "source_page": 1,
+      "source_table_row": 7,
+      "source_bbox": [
+        300.7711929753175,
+        266.4042067087245,
+        393.5793864753175,
+        292.996164748903
+      ],
+      "merged_cell_source_rows": {}
+    },
+    {
+      "strategy": "2. Strategic\ncommunication and\nengagement",
+      "activity_type": "Media engagement &\ncapacity building (including\nClimate communications\nhub)",
+      "activities": "Media workshops; media training and capacity\nbuilding (including grassroots journalists); Youtube\nand new media engagement; facilitating dialogue\nwith media; meetings, seminars, roundtable\ndiscussions with media; media fellowships",
+      "output": "Workshops/ events/ seminars/ round\ntables/ training sessions done with\nmedia stakeholders",
+      "output_indicator": "1. No. of workshops/ events/ seminars/ round tables done with legacy\nmedia stakeholders (across states/ locations)\n2. No. of workshops/ events/ seminars/ round tables done with new\nmedia stakeholders (across states/ locations)\n3. Issues/ topics (including gender and climate) on which media\nstakeholders have been engaged\n4. Evidence/ reports/ data/ perspectives shared with media\nstakeholders",
+      "method": "MIS based documentation (system to be\nsetup); meeting/ workshop reports",
+      "karnataka": "Yes",
+      "id": "KA-P01-R10",
+      "source_page": 1,
+      "source_table_row": 10,
+      "source_bbox": [
+        300.7711929753175,
+        352.4627134087244,
+        393.5793864753175,
+        403.08536440872444
+      ],
+      "merged_cell_source_rows": {
+        "activities": 9
+      }
+    },
+    {
+      "strategy": "3. Engagement with\nand support to\ngovernment and\nelected\nrepresentatives",
+      "activity_type": "Engagement with\nPanchayat and elected\nrepresentatives",
+      "activities": "Conference of Panchayats (CoP)",
+      "output": "CoPs convened",
+      "output_indicator": "1. No. of CoPs completed (across states, across issues)\n2. Resolutions made at CoP",
+      "method": "MIS based documentation (system to be setup)",
+      "karnataka": "Yes",
+      "id": "KA-P02-R10",
+      "source_page": 2,
+      "source_table_row": 10,
+      "source_bbox": [
+        300.77119064417747,
+        334.42838644500006,
+        393.57938334417753,
+        366.80578993000006
+      ],
+      "merged_cell_source_rows": {}
+    },
+    {
+      "strategy": "3. Engagement with\nand support to\ngovernment and\nelected\nrepresentatives",
+      "activity_type": "Engagement with\nPanchayat and elected\nrepresentatives",
+      "activities": "Meetings/ convenings/ workshops/ dialogue",
+      "output": "Panchayats and panchayat\nrepresentatives engaged",
+      "output_indicator": "1. No of panchayats/ panchayat representatives (from across blocks/\ndistricts, by gender, age) represented in COPs\n2. No. of women panchayat members represented\n3. No. and type of other elected representatives (MPs/MLAs) engaged\n(including women, marginalized groups)",
+      "method": "MIS based documentation (system to be\nsetup); CoP reports",
+      "karnataka": "Yes",
+      "id": "KA-P02-R11",
+      "source_page": 2,
+      "source_table_row": 11,
+      "source_bbox": [
+        300.77119064417747,
+        366.80578993000006,
+        393.57938334417753,
+        399.28865727000004
+      ],
+      "merged_cell_source_rows": {}
+    },
+    {
+      "strategy": "3. Engagement with\nand support to\ngovernment and\nelected\nrepresentatives",
+      "activity_type": "Engagement with\nPanchayat and elected\nrepresentatives",
+      "activities": "",
+      "output": "Partnerships with panchayats\nestablished",
+      "output_indicator": "1. Networks/ relationships established with Panchayats where there is a\npotential to work together/ establish long term partnerships",
+      "method": "MIS based documentation (system to be\nsetup); CoP reports",
+      "karnataka": "Yes",
+      "id": "KA-P02-R12",
+      "source_page": 2,
+      "source_table_row": 12,
+      "source_bbox": [
+        300.77119064417747,
+        399.28865727000004,
+        393.57938334417753,
+        431.77152461000003
+      ],
+      "merged_cell_source_rows": {}
+    },
+    {
+      "strategy": "3. Engagement with\nand support to\ngovernment and\nelected\nrepresentatives",
+      "activity_type": "Engagement with\nPanchayat and elected\nrepresentatives",
+      "activities": "Meetings/ convenings/ workshops",
+      "output": "Key community stakeholders other\nthan panchayats engaged",
+      "output_indicator": "1. Key stakeholder groups other than the panchayats (SHG women, local\nleaders, vulnerable communities) engaged in COPs 2. No.\nand type of community groups (including women, marginalized groups)\nprovided information and training on issues of climate change/ climate\naction",
+      "method": "MIS based documentation (system to be\nsetup); CoP reports",
+      "karnataka": "Yes",
+      "id": "KA-P02-R13",
+      "source_page": 2,
+      "source_table_row": 13,
+      "source_bbox": [
+        300.77119064417747,
+        431.77152461000003,
+        393.57938334417753,
+        464.25439195
+      ],
+      "merged_cell_source_rows": {}
+    },
+    {
+      "strategy": "3. Engagement with\nand support to\ngovernment and\nelected\nrepresentatives",
+      "activity_type": "Engagement with\nPanchayat and elected\nrepresentatives",
+      "activities": "",
+      "output": "Ideas generated/ exchanged",
+      "output_indicator": "1. Any new ideas/ narratives that emerged - which are documented",
+      "method": "CoP report",
+      "karnataka": "Yes",
+      "id": "KA-P02-R14",
+      "source_page": 2,
+      "source_table_row": 14,
+      "source_bbox": [
+        300.77119064417747,
+        464.25439195,
+        393.57938334417753,
+        496.73725929
+      ],
+      "merged_cell_source_rows": {}
+    },
+    {
+      "strategy": "3. Engagement with\nand support to\ngovernment and\nelected\nrepresentatives",
+      "activity_type": "Engagement with\nPanchayat and elected\nrepresentatives",
+      "activities": "",
+      "output": "CoP proceedings documented",
+      "output_indicator": "1. Written/ Audio-visual documentation for COPs available",
+      "method": "CoP report",
+      "karnataka": "Yes",
+      "id": "KA-P02-R15",
+      "source_page": 2,
+      "source_table_row": 15,
+      "source_bbox": [
+        300.77119064417747,
+        496.73725929,
+        393.57938334417753,
+        529.3888687980001
+      ],
+      "merged_cell_source_rows": {}
+    },
+    {
+      "strategy": "3. Engagement with\nand support to\ngovernment and\nelected\nrepresentatives",
+      "activity_type": "Capacity building of\nelected representatives",
+      "activities": "Training Panchayats, PRI representatives, Village\nDevelopment Committees (VDCs) and other elected\nrepresentatives like MPs, MLAs",
+      "output": "Trainings completed - Capacity of\nelected representatives built",
+      "output_indicator": "1. No. of panchayats/ VDCs/ MPs/MLAs trained (including women,\nmarignalized groups)\n2. Issues on which panchayats/ VDCs/MPs/MLAs trained (including on\ngender and climate)\n3. Total attendance in training - no. of individuals trained (by gender,\nmarginalized groups)",
+      "method": "MIS based documentation (system to be\nsetup); training reports; project documentation",
+      "karnataka": "Yes",
+      "id": "KA-P03-R01",
+      "source_page": 3,
+      "source_table_row": 1,
+      "source_bbox": [
+        300.77119137265873,
+        77.93070591953149,
+        393.57938432265877,
+        116.22367044999987
+      ],
+      "merged_cell_source_rows": {}
+    },
+    {
+      "strategy": "3. Engagement with\nand support to\ngovernment and\nelected\nrepresentatives",
+      "activity_type": "Capacity building of\nelected representatives",
+      "activities": "Training Panchayats, PRI representatives, Village\nDevelopment Committees (VDCs) and other elected\nrepresentatives like MPs, MLAs",
+      "output": "Panchayat/ village level action plans\ncreated",
+      "output_indicator": "1. No. of panchayats/ VDCs with climate action/ resilience plans post\ntraining",
+      "method": "Project documentation",
+      "karnataka": "Yes",
+      "id": "KA-P03-R02",
+      "source_page": 3,
+      "source_table_row": 2,
+      "source_bbox": [
+        300.77119137265873,
+        116.22367044999987,
+        393.57938432265877,
+        148.70653778999997
+      ],
+      "merged_cell_source_rows": {
+        "activities": 1
+      }
+    },
+    {
+      "strategy": "3. Engagement with\nand support to\ngovernment and\nelected\nrepresentatives",
+      "activity_type": "Engagement with\nGovernment officials",
+      "activities": "Meetings/ convenings/ workshops/ Networking,\nFacilitating Dialogue, Seminars, roundtables and\nmeetings for specific issue based advocacy",
+      "output": "Meetings/ workshops completed",
+      "output_indicator": "1. No of meetings/ workshops/ seminars/ roundtables done with\nGovernment departments/ officials\n2. No. and type of government officials engaged\n3. Government officials across different levels and departments/\nlocations (rural/urban) engaged",
+      "method": "MIS based documentation (system to be setup)",
+      "karnataka": "Yes",
+      "id": "KA-P03-R03",
+      "source_page": 3,
+      "source_table_row": 3,
+      "source_bbox": [
+        300.77119137265873,
+        148.70653778999997,
+        393.57938432265877,
+        181.18940512999984
+      ],
+      "merged_cell_source_rows": {}
+    },
+    {
+      "strategy": "3. Engagement with\nand support to\ngovernment and\nelected\nrepresentatives",
+      "activity_type": "Engagement with\nGovernment officials",
+      "activities": "Meetings/ convenings/ workshops/ Networking,\nFacilitating Dialogue, Seminars, roundtables and\nmeetings for specific issue based advocacy",
+      "output": "Networks/ relationships established\nwith Government departments and\nGovernment bodies",
+      "output_indicator": "1. Networks/ relationships established with government departments\nwhere there is a potential to work together/ establish long term\npartnerships",
+      "method": "MIS based documentation (system to be setup)",
+      "karnataka": "Yes",
+      "id": "KA-P03-R04",
+      "source_page": 3,
+      "source_table_row": 4,
+      "source_bbox": [
+        300.77119137265873,
+        181.18940512999984,
+        393.57938432265877,
+        213.67227246999983
+      ],
+      "merged_cell_source_rows": {
+        "activities": 3
+      }
+    },
+    {
+      "strategy": "3. Engagement with\nand support to\ngovernment and\nelected\nrepresentatives",
+      "activity_type": "Engagement with\nGovernment officials",
+      "activities": "Meetings/ convenings/ workshops/ Networking,\nFacilitating Dialogue, Seminars, roundtables and\nmeetings for specific issue based advocacy",
+      "output": "Information and evidence shared\nwith Government and elected\nrepresentatives",
+      "output_indicator": "Might be too granular to measure",
+      "method": "",
+      "karnataka": "Yes",
+      "id": "KA-P03-R05",
+      "source_page": 3,
+      "source_table_row": 5,
+      "source_bbox": [
+        300.77119137265873,
+        213.67227246999983,
+        393.57938432265877,
+        246.1551398099998
+      ],
+      "merged_cell_source_rows": {
+        "activities": 3
+      }
+    },
+    {
+      "strategy": "3. Engagement with\nand support to\ngovernment and\nelected\nrepresentatives",
+      "activity_type": "Engagement with\nGovernment officials",
+      "activities": "Meetings/ convenings/ workshops/ Networking,\nFacilitating Dialogue, Seminars, roundtables and\nmeetings for specific issue based advocacy",
+      "output": "New dialogues and potential for\npartnerships emerge",
+      "output_indicator": "1. New ideas and potential for partnerships with different stakeholders\nemerge and are documented",
+      "method": "MIS based documentation (system to be setup)",
+      "karnataka": "Yes",
+      "id": "KA-P03-R06",
+      "source_page": 3,
+      "source_table_row": 6,
+      "source_bbox": [
+        300.77119137265873,
+        246.1551398099998,
+        393.57938432265877,
+        278.63800715
+      ],
+      "merged_cell_source_rows": {
+        "activities": 3
+      }
+    },
+    {
+      "strategy": "3. Engagement with\nand support to\ngovernment and\nelected\nrepresentatives",
+      "activity_type": "Partnerships with\nGovernment",
+      "activities": "Signing of MoUs with Government departments;\nengagement on policy and program actions",
+      "output": "MoUs and work orders signed",
+      "output_indicator": "1. No. of MoUs and work orders signed",
+      "method": "MIS based documentation (system to be\nsetup); MoU documents",
+      "karnataka": "Yes",
+      "id": "KA-P03-R07",
+      "source_page": 3,
+      "source_table_row": 7,
+      "source_bbox": [
+        300.77119137265873,
+        278.63800715,
+        393.57938432265877,
+        311.12087449
+      ],
+      "merged_cell_source_rows": {}
+    },
+    {
+      "strategy": "3. Engagement with\nand support to\ngovernment and\nelected\nrepresentatives",
+      "activity_type": "Partnerships with\nGovernment",
+      "activities": "Policy and programmatic support",
+      "output": "Policy and programs on climate\nchange/ climate action introduced; or\nshifts made",
+      "output_indicator": "1. Any new policies, programs or action plans on climate change/\nclimate action drafted\n2. New policies, programs or action plans on climate change/ climate\naction released in the public domain\n3. Any shifts/ modifications made to existing programs or policies (to\nmake them more effective or comprehensive or inclusive etc.)",
+      "method": "Project documentation; interactions with ASAR\nteam; review of policy/ program documents",
+      "karnataka": "Yes",
+      "id": "KA-P03-R08",
+      "source_page": 3,
+      "source_table_row": 8,
+      "source_bbox": [
+        300.77119137265873,
+        311.12087449,
+        393.57938432265877,
+        349.5097177099999
+      ],
+      "merged_cell_source_rows": {}
+    },
+    {
+      "strategy": "3. Engagement with\nand support to\ngovernment and\nelected\nrepresentatives",
+      "activity_type": "Partnerships with\nGovernment",
+      "activities": "Ongoing engagement and technical support",
+      "output": "Ongoing engagement and dialogue on\nvarious issues (such as coal mine\nrepurposing, wetlands, sustainable\nagriculture, crop burning)",
+      "output_indicator": "1. Issues and possible avenues of addressing the same discussed with\nvarious Government representations (across levels, geographies)\n2. Any potential next steps and action points from the engagement\ndocumented.",
+      "method": "MIS based documentation (system to be setup)",
+      "karnataka": "Yes",
+      "id": "KA-P03-R09",
+      "source_page": 3,
+      "source_table_row": 9,
+      "source_bbox": [
+        300.77119137265873,
+        349.5097177099999,
+        393.57938432265877,
+        381.9925850499999
+      ],
+      "merged_cell_source_rows": {}
+    },
+    {
+      "strategy": "3. Engagement with\nand support to\ngovernment and\nelected\nrepresentatives",
+      "activity_type": "Partnerships with\nGovernment",
+      "activities": "Ongoing engagement and technical support",
+      "output": "Advisory/ technical support on\nclimate related issues provided",
+      "output_indicator": "1. Issues on which advisory support and services provided to\nGovernments\n2. Government officials/ departments across levels, where advisory\nsupport and services provided",
+      "method": "MIS based documentation (system to be setup)",
+      "karnataka": "Yes",
+      "id": "KA-P03-R10",
+      "source_page": 3,
+      "source_table_row": 10,
+      "source_bbox": [
+        300.77119137265873,
+        381.9925850499999,
+        393.57938432265877,
+        414.4754523899999
+      ],
+      "merged_cell_source_rows": {
+        "activities": 9
+      }
+    },
+    {
+      "strategy": "3. Engagement with\nand support to\ngovernment and\nelected\nrepresentatives",
+      "activity_type": "Collaborative action with\nGovernments and elected\nrepresentatives",
+      "activities": "Organic Food and Farmers’ festival; Organic Farmers\nMarkets (OFMs);",
+      "output": "Joint events conducted",
+      "output_indicator": "1. No. of joint events conducted - Government/ panchayat/ elected\nrepresentative approval for events\n2. Government/ panchayat and elected representatives attendance/\nengagement in the events",
+      "method": "MIS based documentation (system to be\nsetup); event reports",
+      "karnataka": "Yes",
+      "id": "KA-P03-R11",
+      "source_page": 3,
+      "source_table_row": 11,
+      "source_bbox": [
+        300.77119137265873,
+        414.4754523899999,
+        393.57938432265877,
+        446.95831972999986
+      ],
+      "merged_cell_source_rows": {}
+    },
+    {
+      "strategy": "3. Engagement with\nand support to\ngovernment and\nelected\nrepresentatives",
+      "activity_type": "Collaborative action with\nGovernments and elected\nrepresentatives",
+      "activities": "Design and implementation Climate Resilient\nPanchayats Action Plans;",
+      "output": "Panchayat level action plans created",
+      "output_indicator": "1. No. of panchayats where there is an agreement to work on climate\nresilient panchayats and actions plans\n2. No. of panchayats with climate action/ resilience plans\n3. No. and type or projects initiated under CRP action plan",
+      "method": "MIS based documentation (system to be setup)",
+      "karnataka": "Yes",
+      "id": "KA-P03-R12",
+      "source_page": 3,
+      "source_table_row": 12,
+      "source_bbox": [
+        300.77119137265873,
+        446.95831972999986,
+        393.57938432265877,
+        479.44118706999984
+      ],
+      "merged_cell_source_rows": {}
+    },
+    {
+      "strategy": "3. Engagement with\nand support to\ngovernment and\nelected\nrepresentatives",
+      "activity_type": "Collaborative action with\nGovernments and elected\nrepresentatives",
+      "activities": "Studies and research done in collaboration with\nGovernment",
+      "output": "Joint studies (or modules) completed\nand tools/ materials created with\nGovt. buy in",
+      "output_indicator": "1. No. of studies jointly commissioned and completed\n2. Study reports disseminated\n3. Tools/ materials created",
+      "method": "MIS based documentation (system to be\nsetup); study reports/ tools",
+      "karnataka": "Yes",
+      "id": "KA-P03-R13",
+      "source_page": 3,
+      "source_table_row": 13,
+      "source_bbox": [
+        300.77119137265873,
+        479.44118706999984,
+        393.57938432265877,
+        512.0927965779999
+      ],
+      "merged_cell_source_rows": {}
+    },
+    {
+      "strategy": "3. Engagement with\nand support to\ngovernment and\nelected\nrepresentatives",
+      "activity_type": "Collaborative action with\nGovernments and elected\nrepresentatives",
+      "activities": "Public awareness campaigns",
+      "output": "Public awareness campaigns on\nvarious issues initiated",
+      "output_indicator": "1. Public awareness campaigns initiated on various issues and across\ngeographies\n2. No. and types of stakeholders (including women, marginalized\ngroups) engaged in the campaign\n3. Active role and engagement of Government and elected\nrepresentatives in the campaign",
+      "method": "MIS based documentation (system to be\nsetup); campaign reports",
+      "karnataka": "Yes",
+      "id": "KA-P04-R01",
+      "source_page": 4,
+      "source_table_row": 1,
+      "source_bbox": [
+        300.77119037099703,
+        77.93070591953155,
+        393.579382977247,
+        116.2236704500001
+      ],
+      "merged_cell_source_rows": {}
+    },
+    {
+      "strategy": "3. Engagement with\nand support to\ngovernment and\nelected\nrepresentatives",
+      "activity_type": "Collaborative action with\nGovernments and elected\nrepresentatives",
+      "activities": "Other joint efforts",
+      "output": "Other joint efforts undertaken (such\nas energy audits on PHCs)",
+      "output_indicator": "1. Number and types of joint efforts undertaken\n2. Results and learnings from the efforts documented",
+      "method": "MIS based documentation (system to be\nsetup); project documentation",
+      "karnataka": "Yes",
+      "id": "KA-P04-R02",
+      "source_page": 4,
+      "source_table_row": 2,
+      "source_bbox": [
+        300.77119037099703,
+        116.2236704500001,
+        393.579382977247,
+        148.7216040550001
+      ],
+      "merged_cell_source_rows": {}
+    },
+    {
+      "strategy": "4. Enabling\nCommunity\nResilience",
+      "activity_type": "Community capacity\nbuilding",
+      "activities": "Structured training for educators and communities on\nvarious aspects of climate change and climate action",
+      "output": "Stakeholders capacities built on\nvarious aspects of climate change\nand climate action",
+      "output_indicator": "1. No. and type of stakeholders trained (including women, marignalized\ngroups) on issues of climate change/ climate action (specific issues on\nwhich specific stakeholder groups trained)",
+      "method": "MIS based documentation (system to be\ns e t u p ) ; t r a in i n g r e p o r t s , p r o j e c t d o c umentation",
+      "karnataka": "Yes",
+      "id": "KA-P04-R04",
+      "source_page": 4,
+      "source_table_row": 4,
+      "source_bbox": [
+        300.77119037099703,
+        157.6422025954546,
+        393.579382977247,
+        177.81456176999995
+      ],
+      "merged_cell_source_rows": {}
+    },
+    {
+      "strategy": "4. Enabling\nCommunity\nResilience",
+      "activity_type": "Community capacity\nbuilding",
+      "activities": "Issue specific training to farmers/ other stakeholder\ngroups (such as on sustainable agriculture, organic\ncrops, crop burning, use of data for resilient\nagriculture) (training for women working in the\ninformal economy, Adivasi women, migrants living in\nslums).",
+      "output": "Stakeholder groups trained, engaged\nand their capacities built in-depth\nthrough issue specific engagement",
+      "output_indicator": "1. No. and type of stakeholders trained (including women, marginalized\ngroups) on, and given in-depth advice and support to address climate\nchange/ climate action (specific issues on which specific stakeholder\ngroups trained and supported )",
+      "method": "MIS based documentation (system to be\ns e t u p ) ; t r a i n i n g r e p o r t s , project documentation",
+      "karnataka": "Yes",
+      "id": "KA-P04-R05",
+      "source_page": 4,
+      "source_table_row": 5,
+      "source_bbox": [
+        300.77119037099703,
+        177.81456176999995,
+        393.579382977247,
+        216.20340499000008
+      ],
+      "merged_cell_source_rows": {}
+    },
+    {
+      "strategy": "4. Enabling\nCommunity\nResilience",
+      "activity_type": "Community capacity\nbuilding",
+      "activities": "Community meetings for engagement/ awareness\ngeneration and capacity building",
+      "output": "Community meetings done and\ncapacities of community groups built",
+      "output_indicator": "1. No and type of community meetings/ events done\n2. No. and types of community groups/ members / stakeholders\nengaged in the meetings (diverse community groups - including\nwomen, marginalized groups, across geographies)\n3. Issues on which community groups engaged and made aware",
+      "method": "M I S b a s e d d o c u m e n t a t i o n ( s y s t e m to be\nsetup); project documentation",
+      "karnataka": "Yes",
+      "id": "KA-P04-R06",
+      "source_page": 4,
+      "source_table_row": 6,
+      "source_bbox": [
+        300.77119037099703,
+        216.20340499000008,
+        393.579382977247,
+        248.68627233000007
+      ],
+      "merged_cell_source_rows": {}
+    },
+    {
+      "strategy": "4. Enabling\nCommunity\nResilience",
+      "activity_type": "Community capacity\nbuilding",
+      "activities": "Organic food festivals, events at the community level,\nthrough RWAs",
+      "output": "Community based events organized\nand community groups engaged on\nissues of climate action",
+      "output_indicator": "1. No and type of community events done\n2. No. and types of community groups/ members/ stakeholders\nengaged (including women, marginalized groups)\n3. Issues on which community events done",
+      "method": "M I S b a s e d d o c u m e n t a t i o n ( s y s tem to be\nsetup); project documentation",
+      "karnataka": "Yes",
+      "id": "KA-P04-R07",
+      "source_page": 4,
+      "source_table_row": 7,
+      "source_bbox": [
+        300.77119037099703,
+        248.68627233000007,
+        393.579382977247,
+        275.26316379000014
+      ],
+      "merged_cell_source_rows": {}
+    },
+    {
+      "strategy": "4. Enabling\nCommunity\nResilience",
+      "activity_type": "Establishment of\ncommunity based local\nhubs/ centers / collectives/\nnetworks",
+      "activities": "Creating farmer' collective, 'commons'\ncollective/hubs, gender and climate community\nhubs/ networks",
+      "output": "Local hubs/ collectives and centers\nworking on issues of climate action\nestablished",
+      "output_indicator": "1. No. and type of local hubs/ collectives/ networks and centers\nestablished\n2. No and types of stakeholders engaged these collectives/ hubs/\ncenters\n3. Duration for which these hubs/collectives are sustained\n4. Hubs/ collectives initiate buisness/ collective work\n4. Issues on which these hubs/ collectives engage",
+      "method": "M I S b a s e d d o c u m e n t a t i o n ( s y s t e m t o b e\nsetup); project documentation",
+      "karnataka": "Yes",
+      "id": "KA-P04-R08",
+      "source_page": 4,
+      "source_table_row": 8,
+      "source_bbox": [
+        300.77119037099703,
+        275.26316379000014,
+        393.579382977247,
+        319.9798383100001
+      ],
+      "merged_cell_source_rows": {}
+    },
+    {
+      "strategy": "4. Enabling\nCommunity\nResilience",
+      "activity_type": "Establishment of\ncommunity based local\nhubs/ centers / collectives/\nnetworks",
+      "activities": "Creating farmer' collective, 'commons'\ncollective/hubs, gender and climate community\nhubs/ networks",
+      "output": "Initiatives and efforts undertaken by\nthe local hubs/ collectives",
+      "output_indicator": "1. New ideas/ solutions/ initiatives emerging from the hubs and\ndocumented\n2. Initiatives/ actions taken by the hubs/ collective - documented",
+      "method": "Project documentation",
+      "karnataka": "Yes",
+      "id": "KA-P04-R09",
+      "source_page": 4,
+      "source_table_row": 9,
+      "source_bbox": [
+        300.77119037099703,
+        319.9798383100001,
+        393.579382977247,
+        346.55672976999995
+      ],
+      "merged_cell_source_rows": {
+        "activities": 8
+      }
+    },
+    {
+      "strategy": "4. Enabling\nCommunity\nResilience",
+      "activity_type": "Implementation of pilots/\ninitiatives",
+      "activities": "Engaging with community to adopt sustainable\npractices and implement resource planning; farmer\nextension centers; women led climate solutions",
+      "output": "Pilots implemented with community\ngroups",
+      "output_indicator": "1. Nature and types of pilot initiatives implemented (across geographies/\nissues)\n2. No. and types of community groups engaged with in the pilot\nimplementation\n3. Sustainability of the pilots and readiness for scale",
+      "method": "MIS based documentation (system to be\nsetup); project documentation",
+      "karnataka": "Yes",
+      "id": "KA-P04-R10",
+      "source_page": 4,
+      "source_table_row": 10,
+      "source_bbox": [
+        300.77119037099703,
+        346.55672976999995,
+        393.579382977247,
+        379.03959710999993
+      ],
+      "merged_cell_source_rows": {}
+    },
+    {
+      "strategy": "4. Enabling\nCommunity\nResilience",
+      "activity_type": "Other convenings for\ncommunity engagement",
+      "activities": "Networking, meetings, workshops etc.",
+      "output": "Meetings, workshops, seminars done\nand community groups engaged",
+      "output_indicator": "1. No. of meetings/ workshops/ seminars completed\n2. No. and types of stakeholders engaged (including women,\nmarginalized communities)\n3. New ideas/ solutions on climate action emerge",
+      "method": "MIS based documentation (system to be\nsetup); project documentation",
+      "karnataka": "Yes",
+      "id": "KA-P04-R11",
+      "source_page": 4,
+      "source_table_row": 11,
+      "source_bbox": [
+        300.77119037099703,
+        379.03959710999993,
+        393.579382977247,
+        405.61648857
+      ],
+      "merged_cell_source_rows": {}
+    },
+    {
+      "strategy": "4. Enabling\nCommunity\nResilience",
+      "activity_type": "Efforts to build leadership\nand collective agency\n(among underrepresented\nand marginalized groups -\nwomen, youth, non-formal\nworkers etc.)",
+      "activities": "Seed and support community based collectives\namong underrpresented and marginalized groups;\nsupport local governnance bodies/ community\ncouncils for climate action, anchor insitutions",
+      "output": "Community-based leadership\nstructures and collectives -\nrepresenting under represented and\nmarginalized groups established",
+      "output_indicator": "1. Number and type of collectives groups forms (disaggregated by\ngroups - women, youth, non-formal workers etc.)\n2. Number of stakeholders (women, youth, others) engaged/\nparticipating in the collectives\n3. Training and support to build leadership and agency\n4. Ongoing activities and efforts undertaken by the groups",
+      "method": "M I S b a sed documentation (system to be\nsetup); project documentation",
+      "karnataka": "Yes",
+      "id": "KA-P04-R12",
+      "source_page": 4,
+      "source_table_row": 12,
+      "source_bbox": [
+        300.77119037099703,
+        405.61648857,
+        393.579382977247,
+        444.0436822827273
+      ],
+      "merged_cell_source_rows": {}
+    },
+    {
+      "strategy": "5. Ecosystem\nbuilding and\nfacilitation",
+      "activity_type": "Dialogue, facilitation,\nmeetings, co-creation and\nideas exchange",
+      "activities": "",
+      "output": "Stakeholders capacities built",
+      "output_indicator": "1. Stakeholder groups sensitized, made aware and capacities built on\nclimate issues (through dialogue/ engagement) (including women,\nmarginalized groups)",
+      "method": "Project documentation",
+      "karnataka": "Yes",
+      "id": "KA-P04-R15",
+      "source_page": 4,
+      "source_table_row": 15,
+      "source_bbox": [
+        300.77119037099703,
+        509.81477730999995,
+        393.579382977247,
+        530.2044559433333
+      ],
+      "merged_cell_source_rows": {
+        "activities": 14
+      }
+    },
+    {
+      "strategy": "5. Ecosystem\nbuilding and\nfacilitation",
+      "activity_type": "Dialogue, facilitation,\nmeetings, co-creation and\nideas exchange",
+      "activities": "Workshops, meetings, seminars, summits, retreats,\nround-tables, climate cafe' and other engagement\nsuch as hackathons",
+      "output": "New ideas/ solutions/ models on\nclimate action emerge",
+      "output_indicator": "1. Key issues on climate change/ climate action discussed in the events/\nworkshops/ meetings\n2. Perspectives shared by all stakeholder groups\n3. Any new idea/ solutions to climate issues emerge and are\ndocumented",
+      "method": "Project documentation",
+      "karnataka": "Yes",
+      "id": "KA-P05-R01",
+      "source_page": 5,
+      "source_table_row": 1,
+      "source_bbox": [
+        300.77119064417747,
+        77.92271602873714,
+        393.57938334417753,
+        110.31769456999973
+      ],
+      "merged_cell_source_rows": {}
+    }
+  ]
+}

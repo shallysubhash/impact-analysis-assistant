@@ -8,3 +8,11 @@ __pycache__/
 *.pyo
 .ipynb_checkpoints/
 .DS_Store
+.ruff_cache/
+.mypy_cache/
+.pytest_cache/
+private/
+*.sqlite3
+*.sqlite3-journal
+*.sqlite3-wal
+*.sqlite3-shm

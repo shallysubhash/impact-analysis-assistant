@@ -1,0 +1,36 @@
+{
+  "reports": [
+    {
+      "record_id": "DEMO-001",
+      "synthetic": true,
+      "original_text": "ಗ್ರಾಮದಲ್ಲಿ ಸಭೆ ನಡೆಯಿತು. ಮುಂದಿನ ಸಭೆಯ ಬಗ್ಗೆ ಚರ್ಚಿಸಲಾಯಿತು.",
+      "english_translation": "A meeting was held in the village. The next meeting was discussed.",
+      "activity_details": {
+        "activity": "Community meeting",
+        "activity_status": "reported_as_held",
+        "topics": [
+          "A meeting was held in the village. The next meeting was discussed."
+        ],
+        "decisions": [],
+        "planned_actions": [],
+        "verified_event_count": null
+      }
+    },
+    {
+      "record_id": "DEMO-002",
+      "synthetic": true,
+      "original_text": "ತರಬೇತಿ ನಡೆಸಲು ನಿರ್ಧರಿಸಲಾಯಿತು.",
+      "english_translation": "It was decided to organise training.",
+      "activity_details": {
+        "activity": "Training planning meeting",
+        "activity_status": "reported_as_held",
+        "topics": [
+          "It was decided to organise training."
+        ],
+        "decisions": [],
+        "planned_actions": [],
+        "verified_event_count": null
+      }
+    }
+  ]
+}
